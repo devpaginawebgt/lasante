@@ -1,0 +1,895 @@
+/*
+Theme Name: TEMPLATE X
+Author: Erick Muñoz
+Author URI: http://movisil.com/
+Description: PARA CUALQUIER SITIO WEB.
+Version: 1.0
+*/
+/*
+$colores-azul:225da9;
+$colores-rojo:d71c15;
+$color-blanco:#eeeeee;
+*/
+*,
+*::after,
+*::before{
+	margin: 0px;
+	padding: 0px;
+	box-sizing: inherit;
+}
+html{
+	font-size: 62.5%;
+}
+/*----Color Scroll------*/
+::-webkit-scrollbar {
+  width: .9rem;
+}
+/* Track */
+::-webkit-scrollbar-track {
+  background: #fff; 
+}
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #f59f13; 
+}
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #555; 
+}
+/*-FIN-*/
+body{
+	box-sizing: border-box;
+	font-size: 1.4rem;
+	font-family: 'Roboto', sans-serif;
+	color: #414141;
+}
+input{
+	font-size: inherit!important;
+}
+textarea{
+	font-size: inherit!important;
+}
+a{
+	cursor: pointer;
+	text-decoration: none;
+}
+#logo img{
+	width: 18rem;
+}
+#menuSecunadario{
+	background-color: #222e5e;
+	display: flex;
+	flex:1;
+	padding-bottom: 3px;
+}
+#menuSecunadario .iconosInfoMS i{
+	background-color: #f59f13;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: .5rem;
+}
+#menuSecunadario .iconosInfoMS{
+	color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: none;
+}
+#menu-menu-secundario{
+	margin-top: .5rem;
+	margin-bottom: .5rem;
+}
+#menu-menu-principal li:last-child a{
+	padding-right: 0;
+}
+.lineaVertical{
+	width: 1px;
+    height: 50%;
+    background: #01459c;
+    transform: translate(-50%, 50%);
+    margin-right: 1rem;
+    margin-left: 1rem;
+}
+.telefono.iconosInfoMS i{
+	font-size: 1.1rem;
+}
+.whatapps.iconosInfoMS i{
+	font-size: 1.9rem;
+}
+#menuSecunadario .infoMenuSecunadario{
+	display: flex;
+	margin-right: auto;
+}
+#menuSecunadario #menu-menu-secundario{
+	list-style: none;
+}
+#menuSecunadario #menu-menu-secundario li{
+	display: inline-block;
+}
+.lineaVertical2{
+	width: 1px;
+    height: 50%;
+    background-color: #fff;
+    margin-top: 8px;
+    margin-right: 5px;
+    margin-left: 5px;
+}
+
+#menuSecunadario #menu-menu-secundario li a{
+	color: #fff;
+	margin-left: 4px;
+
+	text-decoration: none;
+	transition: color .4s;
+}
+#menuSecunadario #menu-menu-secundario li a:hover{
+	color: #d81c09;
+}
+#menu-menu-secundario li i{
+	margin-right: .5rem;
+}
+#menuPrincipal{
+	padding-top: 1.5rem;
+	padding-bottom: 1.5rem;
+	border-bottom: solid 1px #222e5e;
+}
+#menuPrincipal .itemsMenu{
+	display: flex;
+	font-size: 1.6rem;
+}
+#menuPrincipal .itemsMenu li a{
+	color: #222e5e;
+	font-weight: 500;
+	transition: color .4s;
+}
+#menuPrincipal .itemsMenu li a:hover{
+	color: #d81c09;
+}
+#menuPrincipal .itemsMenu li{
+	position: relative;
+	padding-right: 3px;
+	padding-left: 3px;
+}
+#menuPrincipal .itemsMenu li:last-child{
+	padding-right: 0px;
+}
+#menuPrincipal .itemsMenu li:not(:last-child)::before{
+	content: "|";
+	position: absolute;
+	top: 3px;
+	right: 0;
+}
+#contenedor_principal{
+	padding-top: 10rem;
+	padding-bottom: 5rem;
+}
+h1.grande {
+	font-size: 5rem;
+	margin-bottom: 1.5rem;
+}
+.especialParrafo{
+	font-size: 1.8rem;
+}
+strong{
+	color: #222e5e;
+}
+.infoHome1{
+	display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.infoImgHome1 .row{
+	float: right;
+}
+.infoImgHome1 img{
+	height: 500px;
+}
+h2.grande {
+	font-size: 3.5rem;
+	margin-bottom: 1.5rem;
+	font-weight: 400;
+}
+#ventajasHome{
+	padding-top: 4rem;
+}
+.homeLista{
+	list-style: none;
+	margin-left: 1rem;
+}
+.homeLista li::before{
+	content: "";
+	font-family: 'Font Awesome 5 Free'!important;
+    font-weight: 400;
+    margin-right: .5rem;
+    color: #225da9;
+}
+.iconoPasos i{
+	font-size: 3rem;
+    background-color: #f5a016;
+    color: #fff;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px auto;
+}
+.pasos{
+	margin-bottom: 5rem;
+	width: 100%;
+}
+.infoPasos{
+	font-size: 1.6rem;
+}
+.infoImgHome2 .row{
+	position: sticky;
+	top: 30rem;
+}
+#footer{
+	background-color: #7c7c7b;
+}
+.contenidoFooter{
+	padding-top: 5rem;
+	color: #fff;
+	padding-bottom: 2rem;
+}
+.logoFooter img{
+	width: 18rem;
+	padding: .5rem 2rem;
+	border-radius: 5px;
+	background-color: #fff;
+}
+.infoFooter{
+	display: flex;
+	justify-content: space-between;
+}
+.itemsFooterInfo{
+	flex: 1;
+	padding: .5rem;
+}
+.itemsFooterInfo:first-child{
+	flex: 1.8;
+}
+.tituloInfoF{
+	font-weight: bold;
+}
+.subtitulo{
+	font-size: 2.3rem; 
+	margin: 0px;
+}
+.lineaVertical{
+	width: 5px;
+    background-color: #414141;
+    position: absolute;
+    top: 0;
+    right: 1.3rem;
+}
+.infoInternaTitulo{
+	display: flex;
+	align-items: center;
+}
+.derechosReservados{
+	color: #a5a5a5;
+	padding-top: 1rem;
+	min-height: 5rem;
+	background: #222e5e;
+}
+#menu-menu-secundario li{
+	position: relative;
+	margin-left: 5px;
+}
+#menu-menu-secundario li:not(:last-child)::before{
+	content: "|";
+    position: absolute;
+    top: 0px;
+    right: -8px;
+    color: #fff;
+}
+.terminosCondiciones{
+	display: flex;
+	justify-content: flex-end;
+}
+.terminosCondiciones p{
+	margin-left: 1rem;
+}
+.botonAzulA{
+	background-color: #225da9;
+    color: #fff;
+    padding: .5rem 2rem;
+    border-radius: 28px;
+    float: right;
+    transition: all .4s;
+    /*animation: pulsate 3s infinite; */
+}
+.botonRojoA{
+	background-color: #222e5e;
+    color: #fff;
+    padding: .5rem 2rem;
+    border-radius: 28px;
+    float: right;
+    transition: all .4s;
+    /*animation: pulsate 3s infinite; */
+}
+.botonAzulA:hover{
+	text-decoration: none;
+	color: #fff;
+	transform: scale(1.04);
+	box-shadow: 0 .5rem 1rem rgba(0,0,0,.25);
+}
+.botonRojoA:hover{
+	text-decoration: none;
+	color: #fff;
+	transform: scale(1.04);
+	box-shadow: 0 .5rem 1rem rgba(0,0,0,.25);
+}
+@keyframes pulsate{
+	0%{
+		transform: scale(1);
+		box-shadow: none;
+	}
+	50%{
+		transform: scale(1.03);
+		box-shadow: 0 1rem 4rem rgba(0,0,0,.25);
+	}
+	100%{
+		transform: scale(1);
+		box-shadow: none;
+	}
+}
+.custom-control-label::after {
+    position: absolute;
+    top: .49rem;
+    left: -1.49rem;
+    display: block;
+    width: 1.2rem;
+    height: 1.2rem;
+    content: "";
+    background: no-repeat 50%/50% 50%;
+}
+.custom-control-label::before {
+    position: absolute;
+    top: .5rem;
+    left: -1.5rem;
+    display: block;
+    width: 1.2rem;
+    height: 1.2rem;
+    pointer-events: none;
+    content: "";
+    background-color: #fff;
+    border: #adb5bd solid 1px;
+}
+.doctorMedicamento .fas{
+	font-size: 1.8rem;
+}
+.form-check-input {
+    position: absolute;
+    margin-top: .4rem;
+    margin-left: -1.8rem;
+}
+.form-group label{
+	padding-left: 0;
+}
+.form-group legend{
+	padding-left: 0;
+}
+#inputPais option{
+	text-transform: uppercase;
+}
+.ui-autocomplete {
+	float: left;
+	box-shadow: 2px 2px 3px #888888;
+        background: #FFF;
+}
+.ui-menu-item {
+	list-style-type: none;
+	padding: 10px;
+}
+.ui-menu-item:hover {
+	background: #F1F1F1;
+}
+
+#logoFarmacias{
+	margin-top: 5rem;
+    margin-bottom: 5rem;
+}
+
+.botonBuscarFarmacias{
+	position: relative;
+}
+.botonBuscarFarmacias button{
+	position: absolute;
+    bottom: 11px;
+}
+#spinnerEditarFarmacia2{
+  display: none;
+  top: -3px;
+  position: relative;
+}
+#alertaFarmacias2{
+	display: none;
+}
+#cargandoTabla2,#contenedorFarmacias2{
+	display: none;
+}
+#buscardoFarmacias{
+	margin-top: 3rem;
+    margin-bottom: 1rem;
+    background-color: #225da926;
+    padding: 4rem 2rem;
+    margin-left: -15px;
+    margin-right: -15px;
+}
+
+
+#contenedor_principal .slick-prev:before, #contenedor_principal .slick-next:before {
+    font-family: 'slick';
+    font-size: 2.2rem;
+    color: #225da9;
+}
+.contenedorImgProducto{
+	padding-left: 10px;
+	padding-right: 10px;
+}
+
+#buscarProducto{
+	margin-top: 3rem;
+    margin-bottom: 1rem;
+    background-color: #225da926;
+    padding: 4rem 2rem;
+    margin-left: -15px;
+    margin-right: -15px;
+}
+#spinnerBuscarProducto{
+	 display: none;
+  top: -3px;
+  position: relative;
+}
+.tituloProducto{
+	text-transform: uppercase;
+}
+.colorAzul{
+	color: #225da9;
+    font-weight: 700;
+}
+.colorRojo{
+	color: #d41c08;
+    font-weight: 700;
+}
+#infoProducto{
+	margin-top: 4rem;
+    margin-bottom: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+}
+#infoProductoEs{
+	display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+#cargandoProducto{
+	display: none;
+}
+#alertaProducto{
+	display: none;
+}
+#infoProducto{
+	display: none;
+}
+#productosImg{
+	margin-top: 6rem;
+}
+.logoImg{
+	width: 90px;
+    margin-right: 4px;
+    margin-top: -5px;
+}
+.spinnerAtulado{
+	color: #01459c;
+    width: 20px;
+    height: 20px;
+    top: 6px;
+}
+#departamentoSpinner{
+	position: absolute;
+    right: -11px;
+  	color: #01459c;
+    width: 20px;
+    height: 20px;
+    top: 6px;
+    display: none;
+}
+.ui-autocomplete{
+	font-size: 13px;
+	font-family: f'Roboto', sans-serif;
+	height: 300px;
+    overflow-y: scroll;
+}
+#doctorSpinner{
+	display: none;
+	position: relative;
+    left: 6px;
+}
+
+
+@media screen and (max-width:992px ) {
+	.itemsMenu{
+		flex:0 0 100%;
+	}
+}
+#menuPrincipal .current-menu-item a{
+	color: #d81c09!important;
+}
+@media (max-width: 57.5rem) {
+	.row{
+		margin: 0px;
+	}
+	.mb-3{
+		padding-left: 40px;
+		padding-right: 40px;
+	}
+	h1.grande {
+	    font-size: 3rem;
+	}
+	#contenedor_principal {
+	    padding-top: 5rem;
+	    padding-bottom: 5rem;
+	}
+	#menuSecunadario{
+		padding-top: 1rem;
+	}
+	.centrarContenido{
+		display: flex;
+	    align-items: center;
+	}
+	#menuPrincipal .itemsMenu li:not(:last-child)::before{
+		content: "";
+	}
+	#menu-menu-principal li:not(:last-child) a{
+		border-bottom: solid 1px #ccc;
+	}
+	.especialParrafo{
+		font-size: 1.5rem;
+	}
+	.infoFooter{
+		flex-wrap: wrap;
+	}
+	.itemsFooterInfo{
+		flex: 0 0 50%;
+	}
+	.logoFooter{
+		text-align: center;
+	}
+	.derechosReservados{
+		text-align: center;
+	}
+	.terminosCondiciones{
+		justify-content: center;
+	}
+	.slick-dots{
+		display: none;
+	}
+	#btnMasInformacionProducto{
+		position: relative;
+		margin-top: 10px;
+	}
+	.centrarInfo{
+		display: flex;
+    	align-items: center;
+	}
+	#btnBuscarFarmacias{
+		position: relative;
+    	margin-top: 1.5rem;
+	}
+}
+.numeroTel{
+  text-decoration: none;
+  color: #fff!important;
+}
+.banderaHome{
+	width: 40px;
+}
+.paises{
+	margin-left: 8px;
+	color: #fff;
+	position: relative;
+}
+.menuPaises{
+	display: none;
+	position: absolute;
+    background-color: #01459c;
+    width: 257px;
+    z-index: 1;
+}
+.tituloPaisSelec{
+	position: relative;
+    margin-top: 4px;
+    cursor: pointer;
+}
+.menuPaises a{
+	display: block;
+	color: #fff;
+	padding-top: 6px;
+    padding-left: 7px;
+}
+.infoImgHome4{
+	padding-left: 35px;
+	padding-right: 35px;
+}
+
+/* Estilos para el Hero Section */
+.jumbotron.course-hero {
+	height: 70vh;
+	color: white;
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  }
+  
+  .jumbotron.course-hero .jumbotron-heading {
+	font-size: 5rem;
+  }
+  
+  .jumbotron.course-hero .lead {
+	font-size: 3rem;
+	color: white;
+  }
+  
+  /* Estilos para la sección de Cursos */
+  .album.courses-album {
+	background-color: #f8f9fa;
+  }
+  
+  .album.courses-album .card {
+	border: none;
+	box-shadow: 0 0.5rem 1rem 0 rgba(0, 0, 0, 0.1);
+  }
+  
+  .album.courses-album .card-img-top {
+	width: 100%;
+	height: 200px;
+	object-fit: cover;
+  }
+  
+  .album.courses-album .card-title {
+	font-size: 1.6rem;
+	font-weight: bold;
+  }
+  
+  .album.courses-album .card-text {
+	font-size: 1.25rem;
+	color: #6c757d;
+  }
+  
+  .album.courses-album .btn {
+	background-color: #222e5e;
+	color: white;
+  }
+  
+  /* Estilos para la sección "Why Choose Us" */
+  .container.why-us-container {
+	text-align: center;
+  }
+  
+  .container.why-us-container .title,
+  .container.why-us-container .heading__primary {
+	color: #343a40;
+	font-size: 2rem;
+	font-weight: bold;
+  }
+  
+  .container.why-us-container .sub-heading,
+  .container.why-us-container .icon-box p {
+	color: #6c757d;
+	font-size: 1.25rem;
+  }
+  
+  .container.why-us-container .icon {
+	font-size: 2.5rem;
+	color: #f69f14;
+  }
+  
+  .container.why-us-container .btn {
+	background-color: #222e5e;
+	color: white;
+  }
+  
+  /* Course Intro Section */
+  .course-intro-section {
+	background-color: #f7f7f7;
+	padding: 80px 0;
+	text-align: center;
+  }
+  
+  .course-intro-section .course-title {
+	color: #333;
+	font-size: 3rem;
+	margin-bottom: 30px;
+  }
+  
+  .course-intro-section .course-description {
+	color: #666;
+	font-size: 1.5rem;
+	line-height: 1.8;
+	margin: 0 auto;
+	max-width: 800px;
+  }
+  
+  .course-intro-section .btn {
+	color: #fff;
+	background-color: #222e5e;
+	border-color: #222e5e;
+	font-size: 1.25rem;
+	padding: 15px 30px;
+	margin-top: 30px;
+	transition: background-color 0.3s ease;
+  }
+  
+  .course-intro-section .btn:hover {
+	background-color: #0056b3;
+  }
+  
+  .course-intro-section .course-thumbnail {
+	max-width: 100%;
+	height: auto;
+	margin-top: 50px;
+  }
+  
+  /* Course Content Section */
+  
+  
+  .course-content-section {
+	padding: 80px 0;
+	text-align: center;
+  }
+  
+  .course-content-section .embed-responsive {
+	position: relative;
+	display: block;
+	width: 100%;
+	padding: 0;
+	overflow: hidden;
+  }
+  
+  .course-content-section .quiz-section {
+	margin-top: 60px;
+  }
+  
+  .course-content-section .quiz-title {
+	color: #333;
+	font-size: 2.5rem;
+	margin-bottom: 60px;
+	padding-bottom: 3rem;
+  }
+  
+  .course-content-section .form-label {
+	display: inline-block;
+	margin-bottom: 0.9rem;
+	font-size: 1.5rem;
+  }
+  
+  .course-content-section .form-check {
+	display: block;
+	padding: 0.65rem 0;
+	font-size: 1.3rem;
+	color: #495057;
+  }
+  
+  .course-content-section .form-check-input {
+	margin-right: 0.5rem;
+  }
+  
+  .course-content-section .form-check-label {
+	color: #495057;
+  }
+  
+  .course-content-section .form-check-input:focus {
+	outline: 0;
+	box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+  }
+  
+  .course-content-section .btn {
+	color: #fff;
+	background-color: #222e5e;
+	border-color: #222e5e;
+	font-size: 1.25rem;
+	padding: 15px 30px;
+	margin-top: 30px;
+	transition: background-color 0.3s ease;
+  }
+  
+  .course-content-section .btn:hover {
+	background-color: #0056b3;
+  }
+  
+  .course-description1 {
+	padding: 20px;
+	background-color: #f8f9fa;
+	border-radius: 5px;
+  }
+  
+  .course-description1 h2 {
+	font-size: 24px;
+	color: #333;
+	margin-bottom: 10px;
+  }
+  
+  .course-description1 p {
+	font-size: 16px;
+	color: #666;
+	line-height: 1.5;
+  }
+  
+  /* Agradecimiento */
+  
+  .thanks-container-all{
+	  margin-top: 3rem;
+	  margin-bottom: 3rem;
+  }
+  
+  .thank-you-image {
+	max-width: 100%;
+	margin-bottom: 30px;
+  }
+  
+  .thank-you-heading {
+	font-size: 32px;
+	color: #333;
+	margin-bottom: 20px;
+  }
+  
+  .thank-you-text {
+	font-size: 18px;
+	color: #666;
+	margin-bottom: 30px;
+  }
+  
+  .btn-primary {
+	background-color: #222e5e;
+	border-color: #222e5e;
+  }
+  
+  .btn-primary:hover {
+	background-color: #0069d9;
+	border-color: #0062cc;
+  }
+  
+  /* Banner de Examen y Curso video */
+  
+  .custom-jumbotron {
+	position: relative;
+	text-align: center;
+	padding: 75px 0;
+  }
+  
+  .custom-jumbotron img {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: center;
+  }
+  
+  .custom-jumbotron .container {
+	position: relative;
+	z-index: 1;
+  }
+  
+  .custom-jumbotron .custom-jumbotron-heading {
+	font-size: 28px;
+	font-weight: bold;
+	color: #FFF;
+  }
+  
+  .custom-jumbotron .custom-jumbotron-description {
+	font-size: 18px;
+	color: #FFF;
+  }
+  
+
+  #btn_crear_sucursal {
+	font-size: 1.5rem;
+  }
+  

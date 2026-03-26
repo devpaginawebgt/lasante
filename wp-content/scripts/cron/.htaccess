@@ -1,0 +1,5 @@
+# Denegar acceso HTTP a todos los archivos PHP
+<FilesMatch "\.(php)$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>

@@ -1,0 +1,20 @@
+# Ignore everything
+/*
+
+# Allow .gitignore itself
+!.gitignore
+
+# Allow wp-content but ignore its contents first
+!/wp-content/
+/wp-content/*
+
+# Allow only these folders inside wp-content
+!/wp-content/plugins/
+!/wp-content/scripts/
+!/wp-content/uploads/
+
+# Allow themes folder but only templateX
+!/wp-content/themes/
+/wp-content/themes/*
+!/wp-content/themes/templateX/
+/wp-content/themes/templateX/images/
